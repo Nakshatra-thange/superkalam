@@ -2,9 +2,9 @@
 
 A real-time voice agent that conducts a mock UPSC Personality Test (interview) in English and Hinglish. The AI "board chairperson" asks questions generated from the candidate's introduction and live answers, and cross-questions what they say. A separate evaluator model then scores the interview on six dimensions, and the board speaks the feedback.
 
-- Live demo: [FILL: link, or "available on request"]
-- Walkthrough (Loom): [FILL: link]
-- Built by [FILL: name] as my first voice agent, for the SuperKalam AI/ML internship application.
+
+- Walkthrough (Loom): https://www.loom.com/share/8a119dd25a0a4f2882e5975d722f15c7
+
 
 ## Why this
 
